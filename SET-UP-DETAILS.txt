@@ -1,0 +1,29 @@
+SET UP DETAILS
+
+TO SETUP THE FRONTEND
+    Run "npm install"
+    Run "npm run dev"
+
+TO SETUP THE BACKEND
+    In vite.config.js change proxy.target ro point to your backend url and then start your backend server
+
+TO SETUP THE DATABASE
+    In /backend/db import the db.sql file to php my admin
+    also setup you .env file by renaming .env.example to .env and filling up the variables
+
+ALL LOGINS
+    STUDENT
+    chinwe.okeke@gmail.com || unityuser
+    abdul.musa@yahoo.com || unityuser
+    funmi.adebayo@outlook.com || unityuser
+    emeka.nwosu@gmail.com || unityuser
+    aisha.bello@gmail.com || unityuser
+    tunde.ogunleye@yahoo.com || unityuser
+    ngozi.eze@outlook.com || unityuser
+    ifeanyi.okoro@gmail.com || unityuser
+    zainab.ibrahim@yahoo.com || unityuser
+    chukwudi.obi@gmail.com || unityuser
+
+    ADMIN
+    admin1@unitybookshop.com || unityadmin
+    admin2@unitybookshop.com || unityadmin
