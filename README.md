@@ -1,12 +1,68 @@
-# React + Vite
+# Unity Bookshop
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to the Unity Bookshop application, a web-based platform for managing book sales, inventory, orders, pickups, downloads, and user accounts. This repository contains both the frontend and backend code for the application.
 
-Currently, two official plugins are available:
+## Setup Instructions
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Frontend Setup
 
-## Expanding the ESLint configuration
+1. Install dependencies:
+   \`\`\`bash
+   npm install
+   \`\`\`
+2. Start the development server:
+   \`\`\`bash
+   npm run dev
+   \`\`\`
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Backend Setup
+
+1. Update the backend URL in the Vite configuration:
+   - Open \`vite.config.js\`.
+   - Modify the \`proxy.target\` to point to your backend server URL.
+2. Start your backend server.
+
+### Database Setup
+
+1. Import the database schema:
+   - Navigate to the \`/backend/db\` directory.
+   - Import the \`db.sql\` file into phpMyAdmin to set up the database structure.
+2. Configure environment variables:
+   - Rename the \`.env.example\` file in the backend directory to \`.env\`.
+   - Fill in the required environment variables (e.g., database credentials) in the \`.env\` file.
+
+## Login Credentials
+
+### Student Accounts
+
+Use the following credentials to log in as a student:
+
+| Email                        | Password    |
+|------------------------------|-------------|
+| chinwe.okeke@gmail.com       | unityuser   |
+| abdul.musa@yahoo.com         | unityuser   |
+| funmi.adebayo@outlook.com    | unityuser   |
+| emeka.nwosu@gmail.com        | unityuser   |
+| aisha.bello@gmail.com        | unityuser   |
+| tunde.ogunleye@yahoo.com     | unityuser   |
+| ngozi.eze@outlook.com        | unityuser   |
+| ifeanyi.okoro@gmail.com      | unityuser   |
+| zainab.ibrahim@yahoo.com     | unityuser   |
+| chukwudi.obi@gmail.com       | unityuser   |
+
+### Admin Accounts
+
+Use the following credentials to log in as an admin:
+
+| Email                        | Password    |
+|------------------------------|-------------|
+| admin1@unitybookshop.com     | unityadmin  |
+| admin2@unitybookshop.com     | unityadmin  |
+
+## Contributing
+
+Contributions are welcome! Please fork this repository, make your changes, and submit a pull request. Ensure your code follows the project's coding standards and includes appropriate tests.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
