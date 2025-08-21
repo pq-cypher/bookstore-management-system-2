@@ -1,2 +1,2 @@
 <?php
-echo password_hash("unityuser", PASSWORD_DEFAULT);
+echo password_hash("unityadmin", PASSWORD_DEFAULT);

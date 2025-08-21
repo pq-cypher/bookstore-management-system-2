@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Aug 19, 2025 at 10:32 PM
+-- Generation Time: Aug 21, 2025 at 04:51 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -41,8 +41,8 @@ CREATE TABLE `admins` (
 --
 
 INSERT INTO `admins` (`id`, `full_name`, `email`, `password_hash`, `created_at`, `deleted_at`) VALUES
-(1, 'Olumide Afolabi', 'admin1@unitybookshop.com', 'svIUBcqJtHjlckzc0JOfviOXt8XHlpawed8P67iWC2n9EiXeRW', '2025-01-01 07:00:00', NULL),
-(2, 'Fatima Lawal', 'admin2@unitybookshop.com', 'svIUBcqJtHjlckzc0JOfviOXt8XHlpawed8P67iWC2n9EiXeRW', '2025-01-02 07:30:00', '2025-06-01 08:00:00');
+(1, 'Olumide Afolabi', 'admin1@unitybookshop.com', '$2y$10$.CMVCkj06bs1WLZQIfp8ZuMO.YCfvkFJfeS69FLkGz2NOQ6/le2C6', '2025-01-01 07:00:00', NULL),
+(2, 'Fatima Lawal', 'admin2@unitybookshop.com', '$2y$10$.CMVCkj06bs1WLZQIfp8ZuMO.YCfvkFJfeS69FLkGz2NOQ6/le2C6', '2025-01-02 07:30:00', '2025-06-01 08:00:00');
 
 -- --------------------------------------------------------
 
@@ -77,7 +77,7 @@ INSERT INTO `books` (`id`, `sku`, `title`, `author`, `genre`, `isbn`, `physical_
 (3, 'B003', 'Purple Hibiscus', 'Chimamanda Ngozi Adichie', 'Fiction', '9781616202415', 4500.00, NULL, 20, 'physical', 'A coming-of-age story in Nigeria.', 1, '2025-01-03 10:00:00', NULL),
 (4, 'B004', 'The Joys of Motherhood', 'Buchi Emecheta', 'Fiction', '9780435909727', NULL, 2500.00, 0, 'softcopy', 'Explores motherhood in colonial Nigeria.', 1, '2025-01-04 10:30:00', NULL),
 (5, 'B005', 'Arrow of God', 'Chinua Achebe', 'Fiction', '9780385014809', 5500.00, 3200.00, 16, 'both', 'Conflict between tradition and colonialism.', 1, '2025-01-05 11:00:00', NULL),
-(6, 'B006', 'Efuru', 'Flora Nwapa', 'Fiction', '9780435900267', 4000.00, NULL, 8, 'physical', 'First novel by a Nigerian woman.', 1, '2025-01-06 11:30:00', NULL),
+(6, 'B006', 'Efuru', 'Flora Nwapa', 'Fiction', '9780435900267', 4000.00, NULL, 6, 'physical', 'First novel by a Nigerian woman.', 1, '2025-01-06 11:30:00', NULL),
 (7, 'B007', 'So Long a Letter', 'Mariama Bâ', 'Fiction', '9780435905552', NULL, 2000.00, 0, 'softcopy', 'A Senegalese novel on women’s rights.', 1, '2025-01-07 12:00:00', NULL),
 (8, 'B008', 'The Fishermen', 'Chigozie Obioma', 'Fiction', '9780316387149', 4800.00, 2800.00, 25, 'both', 'A tale of brotherhood in Nigeria.', 1, '2025-01-08 12:30:00', NULL),
 (9, 'B009', 'A Man of the People', 'Chinua Achebe', 'Fiction', '9780385086165', 5200.00, NULL, 0, 'physical', 'Political satire on corruption.', 1, '2025-01-09 13:00:00', '2025-06-01 11:00:00'),
@@ -185,7 +185,8 @@ INSERT INTO `downloads` (`id`, `user_id`, `book_id`, `order_id`, `downloaded_at`
 (29, 9, 8, 19, '2025-04-19 15:45:00', NULL),
 (30, 1, 7, 1, '2025-04-01 08:15:00', NULL),
 (31, 1, 2, 21, '2025-08-08 13:13:40', NULL),
-(32, 1, 5, 21, '2025-08-08 13:13:40', NULL);
+(32, 1, 5, 21, '2025-08-08 13:13:40', NULL),
+(33, 1, 1, 28, '2025-08-21 14:17:35', NULL);
 
 -- --------------------------------------------------------
 
@@ -276,7 +277,10 @@ INSERT INTO `orders` (`id`, `user_id`, `total`, `status`, `created_at`, `deleted
 (24, 1, 9500.00, 'paid', '2025-08-08 13:26:14', NULL),
 (25, 1, 9500.00, 'pending', '2025-08-08 14:03:47', NULL),
 (26, 1, 5500.00, 'paid', '2025-08-10 13:55:19', NULL),
-(27, 1, 10500.00, 'paid', '2025-08-15 00:47:54', NULL);
+(27, 1, 10500.00, 'paid', '2025-08-15 00:47:54', NULL),
+(28, 1, 6000.00, 'paid', '2025-08-21 14:16:41', NULL),
+(29, 1, 4000.00, 'paid', '2025-08-21 14:27:34', NULL),
+(30, 1, 4000.00, 'pending', '2025-08-21 14:39:22', NULL);
 
 -- --------------------------------------------------------
 
@@ -352,7 +356,10 @@ INSERT INTO `order_items` (`id`, `order_id`, `book_id`, `quantity`, `price`, `fo
 (51, 25, 6, 1, 4000.00, 'physical', NULL),
 (52, 26, 5, 1, 5500.00, 'physical', NULL),
 (53, 27, 5, 1, 5500.00, 'physical', NULL),
-(54, 27, 1, 1, 5000.00, 'physical', NULL);
+(54, 27, 1, 1, 5000.00, 'physical', NULL),
+(55, 28, 1, 2, 3000.00, 'softcopy', NULL),
+(56, 29, 6, 1, 4000.00, 'physical', NULL),
+(57, 30, 6, 1, 4000.00, 'physical', NULL);
 
 --
 -- Triggers `order_items`
@@ -398,7 +405,8 @@ INSERT INTO `password_resets` (`id`, `user_id`, `otp`, `expires_at`, `created_at
 (2, 2, '654321', '2025-04-02 10:00:00', '2025-04-02 08:00:00'),
 (3, 3, '789012', '2025-08-10 10:00:00', '2025-08-08 08:00:00'),
 (4, 4, '345678', '2025-08-11 11:00:00', '2025-08-08 09:00:00'),
-(5, 5, '901234', '2025-08-12 12:00:00', '2025-08-08 10:00:00');
+(5, 5, '901234', '2025-08-12 12:00:00', '2025-08-08 10:00:00'),
+(7, 11, '913098', '2025-08-21 16:43:18', '2025-08-21 14:38:18');
 
 -- --------------------------------------------------------
 
@@ -444,7 +452,10 @@ INSERT INTO `payments` (`id`, `order_id`, `amount`, `status`, `payment_reference
 (21, 21, 16700.00, 'successful', 'TRX_1754658774_b3bd38ae351ae7f0', '2025-08-08 13:13:40', NULL),
 (22, 25, 9500.00, 'pending', 'TRX_1754661827_556ec7f63b7c83ee', NULL, NULL),
 (23, 26, 5500.00, 'successful', 'TRX_1754834119_f59791ad28fa8738', '2025-08-10 13:55:52', NULL),
-(24, 27, 10500.00, 'successful', 'TRX_1755218875_25f605ecc59025ce', '2025-08-15 00:48:31', NULL);
+(24, 27, 10500.00, 'successful', 'TRX_1755218875_25f605ecc59025ce', '2025-08-15 00:48:31', NULL),
+(25, 28, 6000.00, 'successful', 'TRX_1755785801_ae60205e62810f16', '2025-08-21 14:17:35', NULL),
+(26, 29, 4000.00, 'successful', 'TRX_1755786454_f6c62c1b815e47f7', '2025-08-21 14:27:50', NULL),
+(27, 30, 4000.00, 'pending', 'TRX_1755787162_b0ab0c66a8b41720', NULL, NULL);
 
 -- --------------------------------------------------------
 
@@ -488,7 +499,8 @@ INSERT INTO `pickups` (`id`, `order_id`, `book_id`, `picked_up`, `picked_up_at`)
 (21, 21, 1, 0, NULL),
 (22, 26, 5, 0, NULL),
 (23, 27, 5, 0, NULL),
-(24, 27, 1, 0, NULL);
+(24, 27, 1, 0, NULL),
+(25, 29, 6, 1, '2025-08-21 14:30:00');
 
 -- --------------------------------------------------------
 
@@ -510,16 +522,17 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `full_name`, `email`, `password_hash`, `created_at`, `deleted_at`) VALUES
-(1, 'Chinwe Okeke', 'chinwe.okeke@gmail.com', 'bOBSI8TzFw0tXubzFIp58wJ1mixp2LST8qyL2I1d0ITta', '2025-01-01 08:00:00', NULL),
-(2, 'Abdul Musa', 'abdul.musa@yahoo.com', 'bOBSI8TzFw0tXubzFIp58wJ1mixp2LST8qyL2I1d0ITta', '2025-01-02 09:00:00', NULL),
-(3, 'Funmi Adebayo', 'funmi.adebayo@outlook.com', 'bOBSI8TzFw0tXubzFIp58wJ1mixp2LST8qyL2I1d0ITta', '2025-01-03 10:00:00', NULL),
-(4, 'Emeka Nwosu', 'emeka.nwosu@gmail.com', 'bOBSI8TzFw0tXubzFIp58wJ1mixp2LST8qyL2I1d0ITta', '2025-01-04 11:00:00', NULL),
-(5, 'Aisha Bello', 'aisha.bello@gmail.com', 'bOBSI8TzFw0tXubzFIp58wJ1mixp2LST8qyL2I1d0ITta', '2025-01-05 12:00:00', NULL),
-(6, 'Tunde Ogunleye', 'tunde.ogunleye@yahoo.com', 'bOBSI8TzFw0tXubzFIp58wJ1mixp2LST8qyL2I1d0ITta', '2025-01-06 13:00:00', NULL),
-(7, 'Ngozi Eze', 'ngozi.eze@outlook.com', 'bOBSI8TzFw0tXubzFIp58wJ1mixp2LST8qyL2I1d0ITta', '2025-01-07 14:00:00', NULL),
-(8, 'Ifeanyi Okoro', 'ifeanyi.okoro@gmail.com', 'bOBSI8TzFw0tXubzFIp58wJ1mixp2LST8qyL2I1d0ITta', '2025-01-08 15:00:00', NULL),
-(9, 'Zainab Ibrahim', 'zainab.ibrahim@yahoo.com', 'bOBSI8TzFw0tXubzFIp58wJ1mixp2LST8qyL2I1d0ITta', '2025-01-09 16:00:00', '2025-06-01 09:00:00'),
-(10, 'Chukwudi Obi', 'chukwudi.obi@gmail.com', 'bOBSI8TzFw0tXubzFIp58wJ1mixp2LST8qyL2I1d0ITta', '2025-01-10 17:00:00', '2025-07-01 10:00:00');
+(1, 'Chinwe Okeke', 'chinwe.okeke@gmail.com', '$2y$10$jWnZcUhUzrNA3L/anRJg4OUAEWxoMWfGw1oINvJmrjgmo24W4yD4G', '2025-01-01 08:00:00', NULL),
+(2, 'Abdul Musa', 'abdul.musa@yahoo.com', '$2y$10$jWnZcUhUzrNA3L/anRJg4OUAEWxoMWfGw1oINvJmrjgmo24W4yD4G', '2025-01-02 09:00:00', NULL),
+(3, 'Funmi Adebayo', 'funmi.adebayo@outlook.com', '$2y$10$jWnZcUhUzrNA3L/anRJg4OUAEWxoMWfGw1oINvJmrjgmo24W4yD4G', '2025-01-03 10:00:00', NULL),
+(4, 'Emeka Nwosu', 'emeka.nwosu@gmail.com', '$2y$10$jWnZcUhUzrNA3L/anRJg4OUAEWxoMWfGw1oINvJmrjgmo24W4yD4G', '2025-01-04 11:00:00', NULL),
+(5, 'Aisha Bello', 'aisha.bello@gmail.com', '$2y$10$jWnZcUhUzrNA3L/anRJg4OUAEWxoMWfGw1oINvJmrjgmo24W4yD4G', '2025-01-05 12:00:00', NULL),
+(6, 'Tunde Ogunleye', 'tunde.ogunleye@yahoo.com', '$2y$10$jWnZcUhUzrNA3L/anRJg4OUAEWxoMWfGw1oINvJmrjgmo24W4yD4G', '2025-01-06 13:00:00', NULL),
+(7, 'Ngozi Eze', 'ngozi.eze@outlook.com', '$2y$10$jWnZcUhUzrNA3L/anRJg4OUAEWxoMWfGw1oINvJmrjgmo24W4yD4G', '2025-01-07 14:00:00', NULL),
+(8, 'Ifeanyi Okoro', 'ifeanyi.okoro@gmail.com', '$2y$10$jWnZcUhUzrNA3L/anRJg4OUAEWxoMWfGw1oINvJmrjgmo24W4yD4G', '2025-01-08 15:00:00', NULL),
+(9, 'Zainab Ibrahim', 'zainab.ibrahim@yahoo.com', '$2y$10$jWnZcUhUzrNA3L/anRJg4OUAEWxoMWfGw1oINvJmrjgmo24W4yD4G', '2025-01-09 16:00:00', '2025-06-01 09:00:00'),
+(10, 'Chukwudi Obi', 'chukwudi.obi@gmail.com', '$2y$10$jWnZcUhUzrNA3L/anRJg4OUAEWxoMWfGw1oINvJmrjgmo24W4yD4G', '2025-01-10 17:00:00', '2025-07-01 10:00:00'),
+(11, 'dubem', 'dubem2003d@gmail.com', '$2y$10$YflJlJwanvmhurust2f8KeeXDAPecHJnUAj60T0QG5b8v7b6uGZ1S', '2025-08-21 14:31:42', NULL);
 
 -- --------------------------------------------------------
 
@@ -690,13 +703,13 @@ ALTER TABLE `books`
 -- AUTO_INCREMENT for table `cart`
 --
 ALTER TABLE `cart`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=41;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=44;
 
 --
 -- AUTO_INCREMENT for table `downloads`
 --
 ALTER TABLE `downloads`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=33;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=34;
 
 --
 -- AUTO_INCREMENT for table `inventory_logs`
@@ -708,37 +721,37 @@ ALTER TABLE `inventory_logs`
 -- AUTO_INCREMENT for table `orders`
 --
 ALTER TABLE `orders`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=28;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=31;
 
 --
 -- AUTO_INCREMENT for table `order_items`
 --
 ALTER TABLE `order_items`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=55;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=58;
 
 --
 -- AUTO_INCREMENT for table `password_resets`
 --
 ALTER TABLE `password_resets`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
 
 --
 -- AUTO_INCREMENT for table `payments`
 --
 ALTER TABLE `payments`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=25;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=28;
 
 --
 -- AUTO_INCREMENT for table `pickups`
 --
 ALTER TABLE `pickups`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=25;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=26;
 
 --
 -- AUTO_INCREMENT for table `users`
 --
 ALTER TABLE `users`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=12;
 
 --
 -- AUTO_INCREMENT for table `wishlist`

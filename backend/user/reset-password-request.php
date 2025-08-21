@@ -54,7 +54,7 @@ if ($stmt->execute()) {
         $mailer->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
         $mailer->Port = SMTP_PORT;
         
-        $mailer->setFrom(FROM_EMAIL, 'Assurance Bookshop');
+        $mailer->setFrom(FROM_EMAIL, 'Unity Bookshop');
         $mailer->addAddress($email);
         $mailer->isHTML(true);
         $mailer->Subject = 'Password Reset OTP';

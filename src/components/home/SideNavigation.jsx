@@ -20,8 +20,6 @@ export default function SideNavigation({ isOpen, closeSidebar }) {
     { name: 'Search Books', icon: Search, path: '/books' },
     { name: 'Wish List', icon: Heart, path: '/user/wishlist' },
     { name: 'Cart', icon: ShoppingCart, path: '/user/cart' },
-    { name: 'About Us', icon: Info, path: '/about-us' },
-    { name: 'Contact Us', icon: Headset, path: '/contact-us' },
     { name: 'User Login', icon: LogIn, path: '/user-login' },
     { name: 'Register as a new User', icon: PenSquare, path: '/register' },
     { name: 'Admin Login', icon: ShieldUser, path: '/admin-login' },

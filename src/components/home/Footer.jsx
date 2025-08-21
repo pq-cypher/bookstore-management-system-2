@@ -83,7 +83,7 @@ export default function Footer() {
               <span className="font-medium">Email:</span> info@unitybookshop.com
             </p>
             <p className="text-gray-300 text-sm text-center">
-              <span className="font-medium">Location:</span> Suite 0-07 Business Throne Plaza, JD Gomwalk Street, Gudu Plaza, Abuja
+              <span className="font-medium">Location:</span> Keffi 961101, Nasarawa
             </p>
           </div>
         </div>
